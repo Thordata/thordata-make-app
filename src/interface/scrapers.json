@@ -1,0 +1,31 @@
+[
+  { "name": "task_id", "type": "text", "label": "Task ID" },
+  { "name": "task_status", "type": "text", "label": "Task Status" },
+  { "name": "record_count", "type": "number", "label": "Record Count" },
+  {
+    "name": "records",
+    "type": "array",
+    "label": "Complete Records",
+    "spec": [
+      { "name": "id", "type": "any", "label": "ID" },
+      { "name": "url", "type": "text", "label": "URL" },
+      { "name": "name", "type": "text", "label": "Name" },
+      { "name": "title", "type": "text", "label": "Title" },
+      { "name": "description", "type": "text", "label": "Description" },
+      { "name": "company_name", "type": "text", "label": "Company Name" },
+      { "name": "company_url", "type": "text", "label": "Company URL" },
+      { "name": "job_title", "type": "text", "label": "Job Title" },
+      { "name": "job_url", "type": "text", "label": "Job URL" },
+      { "name": "location", "type": "any", "label": "Location" },
+      { "name": "username", "type": "text", "label": "Username" },
+      { "name": "followers", "type": "any", "label": "Followers" },
+      { "name": "video_id", "type": "text", "label": "Video ID" },
+      { "name": "channel", "type": "any", "label": "Channel" },
+      { "name": "views", "type": "any", "label": "Views" },
+      { "name": "asin", "type": "text", "label": "ASIN" },
+      { "name": "price", "type": "any", "label": "Price" },
+      { "name": "rating", "type": "any", "label": "Rating" },
+      { "name": "error", "type": "any", "label": "Record Error" }
+    ]
+  }
+]

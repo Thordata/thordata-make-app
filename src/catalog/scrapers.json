@@ -1,0 +1,229 @@
+[
+  {
+    "id": "linkedin_company_information_by-url",
+    "label": "LinkedIn Company Information",
+    "domain": "linkedin.com",
+    "fields": [
+      {
+        "name": "url",
+        "label": "Company URL",
+        "type": "string",
+        "makeType": "text",
+        "required": true,
+        "visible": true,
+        "description": "This parameter specifies the company URLs to scrape.",
+        "placeholder": "url",
+        "format": "url"
+      }
+    ],
+    "validation_rules": []
+  },
+  {
+    "id": "linkedin_job_listings_information_by-job-url",
+    "label": "LinkedIn Job Listing",
+    "domain": "linkedin.com",
+    "fields": [
+      {
+        "name": "job_url",
+        "label": "Job URL",
+        "type": "string",
+        "makeType": "text",
+        "required": true,
+        "visible": true,
+        "description": "The job listing URL to scrape.",
+        "placeholder": "job_url",
+        "format": "url"
+      }
+    ],
+    "validation_rules": []
+  },
+  {
+    "id": "youtube_video-post_by-keyword",
+    "label": "YouTube Video Keyword",
+    "domain": "youtube.com",
+    "fields": [
+      {
+        "name": "keyword",
+        "label": "Keyword",
+        "type": "string",
+        "makeType": "text",
+        "required": true,
+        "visible": true,
+        "description": "This parameter is used to specify keywords.",
+        "placeholder": "keyword"
+      },
+      {
+        "name": "num_of_posts",
+        "label": "Number of Posts",
+        "type": "string",
+        "makeType": "number",
+        "required": false,
+        "visible": true,
+        "description": "The maximum number of posts to retrieve. Leave empty to use the service limit.",
+        "placeholder": "num_of_posts",
+        "min": 1,
+        "integer": true
+      }
+    ],
+    "validation_rules": [
+      {
+        "type": "positive_integer",
+        "fields": [
+          "num_of_posts"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "youtube_video-post_by-explore",
+    "label": "YouTube Video Explore",
+    "domain": "youtube.com",
+    "fields": [
+      {
+        "name": "url",
+        "label": "URL",
+        "type": "string",
+        "makeType": "text",
+        "required": true,
+        "visible": true,
+        "description": "This parameter is used to specify the URL to crawl.",
+        "placeholder": "url",
+        "format": "url"
+      },
+      {
+        "name": "all_tabs",
+        "label": "All Tabs",
+        "type": "options",
+        "makeType": "select",
+        "required": false,
+        "visible": true,
+        "options": [
+          {
+            "label": "True",
+            "value": "true"
+          },
+          {
+            "label": "False",
+            "value": "flase"
+          }
+        ],
+        "description": "This parameter is used to specify whether to collect all tabs.",
+        "placeholder": "all_tabs"
+      }
+    ],
+    "validation_rules": []
+  },
+  {
+    "id": "facebook_profile_by-profiles-url",
+    "label": "Facebook Profile",
+    "domain": "facebook.com",
+    "fields": [
+      {
+        "name": "url",
+        "label": "Profile URL",
+        "type": "string",
+        "makeType": "text",
+        "required": true,
+        "visible": true,
+        "description": "This parameter is used to specify the Profile URL to be scraped",
+        "placeholder": "url",
+        "format": "url"
+      }
+    ],
+    "validation_rules": []
+  },
+  {
+    "id": "twitter_profile_by-profileurl",
+    "label": "Twitter/X Profile",
+    "domain": "x.com",
+    "fields": [
+      {
+        "name": "url",
+        "label": "Twitter Profile URL",
+        "type": "string",
+        "makeType": "text",
+        "required": true,
+        "visible": true,
+        "description": "This parameter is used to specify the URL of the Twitter profile to scrape.",
+        "placeholder": "url",
+        "format": "url"
+      }
+    ],
+    "validation_rules": []
+  },
+  {
+    "id": "amazon_product_by-category-url",
+    "label": "Amazon Product Category",
+    "domain": "amazon.com",
+    "fields": [
+      {
+        "name": "url",
+        "label": "Category URL",
+        "type": "string",
+        "makeType": "text",
+        "required": true,
+        "visible": true,
+        "description": "Target URL to be scraped",
+        "placeholder": "url",
+        "format": "url"
+      },
+      {
+        "name": "page_turning",
+        "label": "Pages to Scrape",
+        "type": "number",
+        "makeType": "number",
+        "required": true,
+        "visible": true,
+        "description": "Please enter how many pages of products to scrape. For example, if you enter 2, the tool will scrape all products from both page 1 and page 2 of the search results.",
+        "placeholder": "page_turning",
+        "min": 1,
+        "integer": true
+      },
+      {
+        "name": "sort_by",
+        "label": "Sort Order",
+        "type": "options",
+        "makeType": "select",
+        "required": false,
+        "visible": true,
+        "options": [
+          {
+            "label": "Best Sellers",
+            "value": "Best Sellers"
+          },
+          {
+            "label": "Newest Arrivals",
+            "value": "Newest Arrivals"
+          },
+          {
+            "label": "Avg. Customer Review",
+            "value": "Avg. Customer Review"
+          },
+          {
+            "label": "Price: High to Low",
+            "value": "Price: High to Low"
+          },
+          {
+            "label": "Price: Low to High",
+            "value": "Price: Low to High"
+          },
+          {
+            "label": "Featured",
+            "value": "Featured"
+          }
+        ],
+        "description": "Choose how to sort the category page: best sellers,newest arrivals,customer reviews,price,or featured",
+        "placeholder": "sort_by",
+        "default": "Best Sellers"
+      }
+    ],
+    "validation_rules": [
+      {
+        "type": "positive_integer",
+        "fields": [
+          "page_turning"
+        ]
+      }
+    ]
+  }
+]

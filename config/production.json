@@ -1,0 +1,17 @@
+{
+  "environment": "production",
+  "label": "Thordata",
+  "slug": "thordata",
+  "apiOrigin": "https://api.thordata.com",
+  "scraperOrigin": "https://scraperapi.thordata.com",
+  "serpPath": "/request",
+  "serpSchemaPath": "/serp/playground/schema",
+  "scraperOperationsPath": "/web-scraper/schema/operations",
+  "scraperParametersPath": "/web-scraper/schema/parameters",
+  "sdkOperationsPath": "/web-scraper/sdk/operations",
+  "builderPath": "/builder",
+  "taskStatusPath": "/api/web-scraper-api/tasks-status",
+  "taskDownloadPath": "/api/web-scraper-api/tasks-download",
+  "downloadPath": "/download",
+  "connectionCheckPath": "/mcp/serp/statistics"
+}

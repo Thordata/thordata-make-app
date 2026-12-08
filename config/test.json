@@ -1,0 +1,17 @@
+{
+  "environment": "test",
+  "label": "Thordata Test",
+  "slug": "thordata-test",
+  "apiOrigin": "http://api-dev-test.thordata.com",
+  "scraperOrigin": "http://serp-dev-test.thordata.com",
+  "serpPath": "/request_testasdadsa",
+  "serpSchemaPath": "/serp/playground/schema",
+  "scraperOperationsPath": "/web-scraper/schema/operations",
+  "scraperParametersPath": "/web-scraper/schema/parameters",
+  "sdkOperationsPath": "/web-scraper/sdk/operations",
+  "builderPath": "/builder",
+  "taskStatusPath": "/api/web-scraper-api/tasks-status",
+  "taskDownloadPath": "/api/web-scraper-api/tasks-download",
+  "downloadPath": "/download",
+  "connectionCheckPath": "/mcp/serp/statistics"
+}

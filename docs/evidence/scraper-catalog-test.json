@@ -1,0 +1,126 @@
+{
+  "capturedAt": "2026-11-21T02:16:20.135Z",
+  "environment": "test",
+  "endpoint": "http://api-dev-test.thordata.com/web-scraper/sdk/operations",
+  "discoveryValidated": true,
+  "platformValidated": false,
+  "submissions": 0,
+  "products": [
+    {
+      "spider_id": "linkedin_company_information_by-url",
+      "name": "URL",
+      "domain": "linkedin.com",
+      "fields": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "optionCount": 0
+        }
+      ]
+    },
+    {
+      "spider_id": "linkedin_job_listings_information_by-job-url",
+      "name": "Job URL",
+      "domain": "linkedin.com",
+      "fields": [
+        {
+          "name": "job_url",
+          "type": "string",
+          "required": true,
+          "optionCount": 0
+        }
+      ]
+    },
+    {
+      "spider_id": "youtube_video-post_by-keyword",
+      "name": "Keyword",
+      "domain": "youtube.com",
+      "fields": [
+        {
+          "name": "keyword",
+          "type": "string",
+          "required": true,
+          "optionCount": 0
+        },
+        {
+          "name": "num_of_posts",
+          "type": "string",
+          "required": false,
+          "optionCount": 0
+        }
+      ]
+    },
+    {
+      "spider_id": "facebook_profile_by-profiles-url",
+      "name": "Profile URL",
+      "domain": "facebook.com",
+      "fields": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "optionCount": 0
+        }
+      ]
+    },
+    {
+      "spider_id": "youtube_video-post_by-explore",
+      "name": "Explore",
+      "domain": "youtube.com",
+      "fields": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "optionCount": 0
+        },
+        {
+          "name": "all_tabs",
+          "type": "options",
+          "required": false,
+          "optionCount": 2
+        }
+      ]
+    },
+    {
+      "spider_id": "twitter_profile_by-profileurl",
+      "name": "Profile URL",
+      "domain": "x.com",
+      "fields": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "optionCount": 0
+        }
+      ]
+    },
+    {
+      "spider_id": "amazon_product_by-category-url",
+      "name": "Category URL",
+      "domain": "amazon.com",
+      "fields": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "optionCount": 0
+        },
+        {
+          "name": "sort_by",
+          "type": "options",
+          "required": false,
+          "optionCount": 6
+        },
+        {
+          "name": "page_turning",
+          "type": "number",
+          "required": true,
+          "optionCount": 0
+        }
+      ]
+    }
+  ],
+  "unsupported": []
+}

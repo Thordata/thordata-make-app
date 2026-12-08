@@ -1,0 +1,10 @@
+{
+  "google": { "q": "NASA", "num": 1 },
+  "linkedin_company_information_by-url": { "url": "https://www.linkedin.com/company/microsoft/" },
+  "linkedin_job_listings_information_by-job-url": { "job_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-microsoft-4492041645" },
+  "youtube_video-post_by-keyword": { "keyword": "NASA", "num_of_posts": 1 },
+  "youtube_video-post_by-explore": { "url": "https://www.youtube.com/feed/storefront?bp=ogUCKAU%3D", "all_tabs": "flase" },
+  "facebook_profile_by-profiles-url": { "url": "https://www.facebook.com/NASA/" },
+  "twitter_profile_by-profileurl": { "url": "https://x.com/NASA" },
+  "amazon_product_by-category-url": { "url": "https://www.amazon.com/s?i=computers&rh=n%3A565108", "page_turning": 1 }
+}

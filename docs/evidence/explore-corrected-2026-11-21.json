@@ -1,0 +1,26 @@
+{
+  "capturedAt": "2026-11-21T02:22:18.033Z",
+  "input": {
+    "url": "https://www.youtube.com/feed/storefront?bp=ogUCKAU%3D",
+    "all_tabs": "flase"
+  },
+  "inputSource": "dify/thordata-serp-plugin/README.md",
+  "reason": "The original task had terminal Failed status. This new request uses the documented Explore URL.",
+  "report": {
+    "environment": "production",
+    "operation": "youtube_video-post_by-explore",
+    "validation": "direct_http_contract",
+    "platformValidated": false,
+    "request_count": 7,
+    "submissions": 1,
+    "status_requests": 4,
+    "classification": "success",
+    "http_status": 200,
+    "service_code": 200,
+    "task_status": "Ready",
+    "record_count": 10,
+    "error_record_count": 0,
+    "target_unavailable_count": 0,
+    "elapsed_ms": 21603
+  }
+}

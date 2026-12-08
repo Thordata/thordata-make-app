@@ -1,0 +1,10 @@
+node_modules/
+build/
+dist/
+.cache/
+.env*
+deployments/*.local.json
+docs/evidence/raw/
+__pycache__/
+# Release archives are attached to a release, never committed.
+*.zip

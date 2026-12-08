@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "algorithm": "sha256",
+  "schema_version": "1",
+  "engines": [
+    "google",
+    "google_ai_mode",
+    "google_web",
+    "google_shopping",
+    "google_local",
+    "google_videos",
+    "google_news",
+    "google_flights",
+    "google_images",
+    "google_lens",
+    "google_trends",
+    "google_hotels",
+    "google_play",
+    "google_play_product",
+    "google_play_games",
+    "google_play_movies",
+    "google_play_books",
+    "google_jobs",
+    "google_scholar",
+    "google_scholar_cite",
+    "google_scholar_author",
+    "google_maps",
+    "google_finance",
+    "google_finance_markets",
+    "google_patents",
+    "google_patents_details",
+    "bing",
+    "bing_images",
+    "bing_videos",
+    "bing_news",
+    "bing_maps",
+    "bing_shopping",
+    "yandex",
+    "duckduckgo"
+  ],
+  "scrapers": [
+    "linkedin_company_information_by-url",
+    "linkedin_job_listings_information_by-job-url",
+    "youtube_video-post_by-keyword",
+    "youtube_video-post_by-explore",
+    "facebook_profile_by-profiles-url",
+    "twitter_profile_by-profileurl",
+    "amazon_product_by-category-url"
+  ],
+  "files": [
+    {
+      "path": "schemas/serp.schema.json",
+      "sha256": "9cd490c1c81d2dd878ad9c3dc48d72f39f7971f687b0030a3a3345d8270bc9d3",
+      "source": "../n8n/n8n-nodes-thordata/nodes/Thordata/serp-schema.snapshot.json",
+      "locale": "en"
+    },
+    {
+      "path": "schemas/web-scraper.schema.json",
+      "sha256": "d6b733512640422b6c84887d21fff1537c04814da5216c175b975e746d8a2a71",
+      "source": "../n8n/n8n-nodes-thordata/nodes/Thordata/web-scraper-schema.snapshot.json",
+      "locale": "en"
+    },
+    {
+      "path": "schemas/labels.en.json",
+      "sha256": "f258c3cdab2f0c0207eea08a93d3bf4bf33675ac33421e23aec7f2317d96db5d"
+    },
+    {
+      "path": "src/catalog/engines.json",
+      "sha256": "da44f0e0a407d20adba9f90033898c4d05bee835fdc358207edcef1e7526760b"
+    },
+    {
+      "path": "src/catalog/scrapers.json",
+      "sha256": "f4ef93f87fae4faa15a6133fbc9fed9dd501310ac8d1f51cc0a396dfc35a54bc"
+    }
+  ]
+}

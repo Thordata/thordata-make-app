@@ -1,0 +1,53 @@
+[
+  { "name": "engine", "type": "text", "label": "Engine" },
+  { "name": "query", "type": "any", "label": "Query" },
+  { "name": "task_id", "type": "text", "label": "Task ID" },
+  {
+    "name": "result",
+    "type": "collection",
+    "label": "Complete Result",
+    "spec": [
+      { "name": "search_metadata", "type": "collection", "label": "Search Metadata" },
+      { "name": "search_parameters", "type": "collection", "label": "Search Parameters" },
+      { "name": "search_information", "type": "collection", "label": "Search Information" },
+      { "name": "organic", "type": "array", "label": "Organic Results", "spec": [
+        { "name": "title", "type": "text", "label": "Title" },
+        { "name": "link", "type": "text", "label": "Link" },
+        { "name": "snippet", "type": "text", "label": "Snippet" },
+        { "name": "position", "type": "number", "label": "Position" }
+      ] },
+      { "name": "organic_results", "type": "array", "label": "Organic Results (Engine Format)", "spec": [
+        { "name": "title", "type": "text", "label": "Title" },
+        { "name": "link", "type": "text", "label": "Link" },
+        { "name": "snippet", "type": "text", "label": "Snippet" },
+        { "name": "position", "type": "number", "label": "Position" }
+      ] },
+      { "name": "images", "type": "array", "label": "Images", "spec": [
+        { "name": "title", "type": "text", "label": "Title" },
+        { "name": "link", "type": "text", "label": "Link" },
+        { "name": "original", "type": "text", "label": "Original Image" },
+        { "name": "thumbnail", "type": "text", "label": "Thumbnail" }
+      ] },
+      { "name": "places", "type": "array", "label": "Places", "spec": [
+        { "name": "title", "type": "text", "label": "Title" },
+        { "name": "address", "type": "text", "label": "Address" },
+        { "name": "rating", "type": "number", "label": "Rating" }
+      ] },
+      { "name": "news", "type": "array", "label": "News", "spec": [
+        { "name": "title", "type": "text", "label": "Title" },
+        { "name": "link", "type": "text", "label": "Link" },
+        { "name": "snippet", "type": "text", "label": "Snippet" }
+      ] },
+      { "name": "videos", "type": "array", "label": "Videos", "spec": [
+        { "name": "title", "type": "text", "label": "Title" },
+        { "name": "link", "type": "text", "label": "Link" }
+      ] },
+      { "name": "shopping", "type": "array", "label": "Shopping Results", "spec": [
+        { "name": "title", "type": "text", "label": "Title" },
+        { "name": "link", "type": "text", "label": "Link" },
+        { "name": "price", "type": "any", "label": "Price" }
+      ] },
+      { "name": "results", "type": "array", "label": "Results", "spec": { "type": "any" } }
+    ]
+  }
+]

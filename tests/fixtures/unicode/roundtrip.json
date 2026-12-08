@@ -1,0 +1,7 @@
+{
+  "query": "北京 weather \"today\" 🌏",
+  "records": [
+    {"标题": "中文网页", "description": "English 和中文\nSecond line 😀", "name": "测试企业", "key": "business-key"},
+    {"title": "𠮷野", "keyword": "中文搜索", "url": "https://example.com/中文"}
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "capturedAt": "2026-11-21T02:30:41.559Z",
+  "validation": "direct_http_contract",
+  "platformValidated": false,
+  "search": {
+    "test": "success",
+    "production": "success"
+  },
+  "productionScrapers": {
+    "successful": 7,
+    "total": 7,
+    "records": 42,
+    "results": [
+      {
+        "environment": "production",
+        "operation": "linkedin_company_information_by-url",
+        "validation": "direct_http_contract",
+        "platformValidated": false,
+        "request_count": 5,
+        "submissions": 1,
+        "status_requests": 2,
+        "classification": "success",
+        "http_status": 200,
+        "service_code": 200,
+        "task_status": "Ready",
+        "record_count": 1,
+        "error_record_count": 0,
+        "target_unavailable_count": 0,
+        "elapsed_ms": 10755
+      },
+      {
+        "environment": "production",
+        "operation": "linkedin_job_listings_information_by-job-url",
+        "validation": "direct_http_contract",
+        "platformValidated": false,
+        "request_count": 5,
+        "submissions": 1,
+        "status_requests": 2,
+        "classification": "success",
+        "http_status": 200,
+        "service_code": 200,
+        "task_status": "Ready",
+        "record_count": 1,
+        "error_record_count": 0,
+        "target_unavailable_count": 0,
+        "elapsed_ms": 8700
+      },
+      {
+        "environment": "production",
+        "operation": "youtube_video-post_by-keyword",
+        "validation": "direct_http_contract",
+        "platformValidated": false,
+        "request_count": 5,
+        "submissions": 1,
+        "status_requests": 2,
+        "classification": "success",
+        "http_status": 200,
+        "service_code": 200,
+        "task_status": "Ready",
+        "record_count": 1,
+        "error_record_count": 0,
+        "target_unavailable_count": 0,
+        "elapsed_ms": 8211
+      },
+      {
+        "environment": "production",
+        "operation": "youtube_video-post_by-explore",
+        "validation": "direct_http_contract",
+        "platformValidated": false,
+        "request_count": 7,
+        "submissions": 1,
+        "status_requests": 4,
+        "classification": "success",
+        "http_status": 200,
+        "service_code": 200,
+        "task_status": "Ready",
+        "record_count": 10,
+        "error_record_count": 0,
+        "target_unavailable_count": 0,
+        "elapsed_ms": 21603
+      },
+      {
+        "environment": "production",
+        "operation": "facebook_profile_by-profiles-url",
+        "validation": "direct_http_contract",
+        "platformValidated": false,
+        "request_count": 5,
+        "submissions": 1,
+        "status_requests": 2,
+        "classification": "success",
+        "http_status": 200,
+        "service_code": 200,
+        "task_status": "Ready",
+        "record_count": 1,
+        "error_record_count": 0,
+        "target_unavailable_count": 0,
+        "elapsed_ms": 9679
+      },
+      {
+        "environment": "production",
+        "operation": "twitter_profile_by-profileurl",
+        "validation": "direct_http_contract",
+        "platformValidated": false,
+        "request_count": 5,
+        "submissions": 1,
+        "status_requests": 2,
+        "classification": "success",
+        "http_status": 200,
+        "service_code": 200,
+        "task_status": "Ready",
+        "record_count": 1,
+        "error_record_count": 0,
+        "target_unavailable_count": 0,
+        "elapsed_ms": 9306
+      },
+      {
+        "environment": "production",
+        "operation": "amazon_product_by-category-url",
+        "validation": "direct_http_contract",
+        "platformValidated": false,
+        "request_count": 12,
+        "submissions": 1,
+        "status_requests": 9,
+        "classification": "success",
+        "http_status": 200,
+        "service_code": 200,
+        "task_status": "Ready",
+        "record_count": 27,
+        "error_record_count": 0,
+        "target_unavailable_count": 0,
+        "elapsed_ms": 52070
+      }
+    ]
+  },
+  "testScrapers": [
+    {
+      "operation": "linkedin_company_information_by-url",
+      "status": "Running"
+    },
+    {
+      "operation": "linkedin_job_listings_information_by-job-url",
+      "status": "Running"
+    },
+    {
+      "operation": "youtube_video-post_by-keyword",
+      "status": "Running"
+    },
+    {
+      "operation": "youtube_video-post_by-explore",
+      "status": "Running"
+    },
+    {
+      "operation": "facebook_profile_by-profiles-url",
+      "status": "Running"
+    },
+    {
+      "operation": "twitter_profile_by-profileurl",
+      "status": "Running"
+    },
+    {
+      "operation": "amazon_product_by-category-url",
+      "status": "Failed"
+    }
+  ],
+  "originalExploreInput": {
+    "url": "https://www.youtube.com/feed/explore",
+    "all_tabs": "flase"
+  },
+  "correctedExploreInput": {
+    "url": "https://www.youtube.com/feed/storefront?bp=ogUCKAU%3D",
+    "all_tabs": "flase"
+  },
+  "billableOperationAttempts": {
+    "searches": 2,
+    "scraperSubmissions": 15,
+    "automaticResubmissions": 0
+  },
+  "testHttpsCertificate": "CERT_HAS_EXPIRED",
+  "productionPackageSynchronized": false
+}

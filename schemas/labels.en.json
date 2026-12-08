@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "locale": "en",
+  "description": "Reviewed English labels and constraints applied at build time. Upstream option values are preserved.",
+  "engines": {},
+  "scrapers": {
+    "linkedin_company_information_by-url": {
+      "label": "LinkedIn Company Information",
+      "fields": { "url": { "format": "url" } }
+    },
+    "linkedin_job_listings_information_by-job-url": {
+      "label": "LinkedIn Job Listing",
+      "fields": { "job_url": { "format": "url", "description": "The job listing URL to scrape." } }
+    },
+    "youtube_video-post_by-keyword": {
+      "label": "YouTube Video Keyword",
+      "fields": {
+        "num_of_posts": {
+          "label": "Number of Posts",
+          "description": "The maximum number of posts to retrieve. Leave empty to use the service limit.",
+          "makeType": "number",
+          "integer": true,
+          "min": 1,
+          "omit_default": true
+        }
+      }
+    },
+    "youtube_video-post_by-explore": {
+      "label": "YouTube Video Explore",
+      "fields": {
+        "url": { "format": "url" },
+        "all_tabs": { "option_labels": { "true": "True", "flase": "False" } }
+      }
+    },
+    "facebook_profile_by-profiles-url": {
+      "label": "Facebook Profile",
+      "fields": { "url": { "format": "url" } }
+    },
+    "twitter_profile_by-profileurl": {
+      "label": "Twitter/X Profile",
+      "fields": { "url": { "format": "url" } }
+    },
+    "amazon_product_by-category-url": {
+      "label": "Amazon Product Category",
+      "fields": {
+        "url": { "label": "Category URL", "format": "url" },
+        "page_turning": { "label": "Pages to Scrape", "integer": true, "min": 1 }
+      }
+    }
+  }
+}

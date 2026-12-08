@@ -1,0 +1,38 @@
+{
+  "capturedAt": "2026-11-21T02:30:41.559Z",
+  "environment": "test",
+  "validation": "read_only_existing_tasks",
+  "submissionCount": 0,
+  "http_status": 200,
+  "service_code": 200,
+  "results": [
+    {
+      "operation": "linkedin_company_information_by-url",
+      "status": "Running"
+    },
+    {
+      "operation": "linkedin_job_listings_information_by-job-url",
+      "status": "Running"
+    },
+    {
+      "operation": "youtube_video-post_by-keyword",
+      "status": "Running"
+    },
+    {
+      "operation": "youtube_video-post_by-explore",
+      "status": "Running"
+    },
+    {
+      "operation": "facebook_profile_by-profiles-url",
+      "status": "Running"
+    },
+    {
+      "operation": "twitter_profile_by-profileurl",
+      "status": "Running"
+    },
+    {
+      "operation": "amazon_product_by-category-url",
+      "status": "Failed"
+    }
+  ]
+}

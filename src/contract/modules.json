@@ -1,0 +1,36 @@
+[
+  {
+    "id": "runSerpQuery",
+    "label": "Run a SERP Query",
+    "description": "Runs a search query with the selected engine.",
+    "moduleType": "action",
+    "actionCrud": "read"
+  },
+  {
+    "id": "createScrapingTask",
+    "label": "Create a Scraping Task",
+    "description": "Submits one scraping task and returns its task ID.",
+    "moduleType": "action",
+    "actionCrud": "create"
+  },
+  {
+    "id": "getScrapingTask",
+    "label": "Get a Scraping Task",
+    "description": "Retrieves the current status of a scraping task.",
+    "moduleType": "action",
+    "actionCrud": "read"
+  },
+  {
+    "id": "getScrapingResults",
+    "label": "Get Scraping Results",
+    "description": "Retrieves complete records from a ready scraping task.",
+    "moduleType": "action",
+    "actionCrud": "read"
+  },
+  {
+    "id": "makeApiCall",
+    "label": "Make an API Call",
+    "description": "Performs an arbitrary authorized API call.",
+    "moduleType": "universal"
+  }
+]

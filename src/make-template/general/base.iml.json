@@ -1,0 +1,11 @@
+{
+  "timeout": "{{common.timeout}}",
+  "log": {
+    "sanitize": [
+      "request.headers.authorization",
+      "request.headers.sign",
+      "request.url",
+      "response.body"
+    ]
+  }
+}

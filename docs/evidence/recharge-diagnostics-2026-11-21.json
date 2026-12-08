@@ -1,0 +1,76 @@
+{
+  "capturedAt": "2026-11-21T02:30:45.450Z",
+  "method": "read_only_task_list",
+  "reports": [
+    {
+      "environment": "test",
+      "http_status": 200,
+      "service_code": 200,
+      "tasks": [
+        {
+          "operation": "amazon_product_by-category-url",
+          "api_code": 400,
+          "success_number": 0,
+          "error_number": 1,
+          "message": "520 Other Errors - Other undefined errors."
+        }
+      ]
+    },
+    {
+      "environment": "production",
+      "http_status": 200,
+      "service_code": 200,
+      "tasks": [
+        {
+          "operation": "amazon_product_by-category-url",
+          "api_code": 200,
+          "success_number": 27,
+          "error_number": 0,
+          "message": ""
+        },
+        {
+          "operation": "twitter_profile_by-profileurl",
+          "api_code": 200,
+          "success_number": 1,
+          "error_number": 0,
+          "message": ""
+        },
+        {
+          "operation": "facebook_profile_by-profiles-url",
+          "api_code": 200,
+          "success_number": 1,
+          "error_number": 0,
+          "message": ""
+        },
+        {
+          "operation": "youtube_video-post_by-explore",
+          "api_code": 400,
+          "success_number": 0,
+          "error_number": 1,
+          "message": "{'300 Not collected - Failed to get hashtag parameters, unable to continue crawling'}"
+        },
+        {
+          "operation": "youtube_video-post_by-keyword",
+          "api_code": 200,
+          "success_number": 1,
+          "error_number": 0,
+          "message": ""
+        },
+        {
+          "operation": "linkedin_job_listings_information_by-job-url",
+          "api_code": 200,
+          "success_number": 1,
+          "error_number": 0,
+          "message": ""
+        },
+        {
+          "operation": "linkedin_company_information_by-url",
+          "api_code": 200,
+          "success_number": 1,
+          "error_number": 0,
+          "message": ""
+        }
+      ]
+    }
+  ]
+}

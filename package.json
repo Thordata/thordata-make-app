@@ -1,0 +1,26 @@
+{
+  "name": "thordata-make-app",
+  "version": "0.2.5",
+  "private": true,
+  "type": "module",
+  "description": "Thordata Make Custom App source and two-environment build tools",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node tools/build.mjs test && node tools/build.mjs production && node --test tests/*.test.mjs",
+    "check": "node tools/validate.mjs",
+    "build:test": "node tools/build.mjs test",
+    "build:production": "node tools/build.mjs production",
+    "verify:artifacts": "node tools/build.mjs test && node tools/build.mjs production && node tools/verify-artifacts.mjs",
+    "package:all": "node tools/build.mjs test && node tools/build.mjs production && node tools/verify-artifacts.mjs && python tools/package.py && node tools/verify-artifacts.mjs --archives",
+    "smoke:test": "node tools/smoke.mjs test",
+    "smoke:production": "node tools/smoke.mjs production",
+    "package:test": "node tools/build.mjs test && node tools/verify-artifacts.mjs --environment test && python tools/package.py --environment test && node tools/verify-artifacts.mjs --environment test --archives",
+    "package:production": "node tools/build.mjs production && node tools/verify-artifacts.mjs --environment production && python tools/package.py --environment production && node tools/verify-artifacts.mjs --environment production --archives"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}
